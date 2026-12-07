@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SYLLINEX&theme=radical&hide_border=true" width="48%" alt="Syl's Streak" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=SYLLINEX&layout=compact&theme=radical&hide_border=true" width="38%" alt="Top Langs" />
+
 </p>
 
 <!--
